@@ -1,0 +1,43 @@
+.navbar a{
+	text-decoration:none;
+	padding:10px;
+	display:block;
+	text-align:Center;
+	color:black;
+}
+.navbar ul{
+	list-style-type:none;
+	background-color:white;
+	padding:0px;
+	margin:0px;
+	overflow: hidden;
+	width:100%
+	}
+.navbar a:hover{
+	color:red;
+	font-size:20px;
+	text-decoration:underline;
+	}
+.navbar li{
+	float:left;
+	padding-left:50px;
+}
+.navbar li{
+	float:left;
+	padding-left:50px;
+}	
+.navbar1 a{
+	text-decoration:none;
+	padding:10px;
+	display:block;
+	text-align:Center;
+	color:white;
+}
+.navbar1 ul{
+	list-style-type:none;
+	background-color: #334a59;
+	padding-top:0px;
+	margin:0px;
+	overflow: hidden;
+	width:100%
+}
